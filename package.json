@@ -1,0 +1,13 @@
+{
+  "name": "margadarshi",
+  "version": "1.0.0",
+  "description": "Margadarshi: a personal AI career agent that remembers a student and re-plans their week.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "license": "MIT"
+}

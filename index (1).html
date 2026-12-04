@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Margadarshi: your AI career guide</title>
+  <meta name="description" content="A personal AI career agent that learns your goals and re-plans your week.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body hidden>
+  <header class="top">
+    <div class="who"><span id="who"></span><button class="ghost" data-act="logout">Sign out</button></div>
+    <h1>Margadarshi</h1>
+    <p id="tagline">Tell me where you are. I'll plan your week.</p>
+    <nav id="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" data-tab="profile" aria-selected="true">Profile</button>
+      <button role="tab" data-tab="roadmap">Roadmap</button>
+      <button role="tab" data-tab="projects">Projects</button>
+      <button role="tab" data-tab="opps">Opportunities</button>
+      <button role="tab" data-tab="week">This week</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-profile" class="panel"></section>
+    <section id="tab-roadmap" class="panel" hidden></section>
+    <section id="tab-projects" class="panel" hidden></section>
+    <section id="tab-opps" class="panel" hidden></section>
+    <section id="tab-week" class="panel" hidden></section>
+  </main>
+
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-text"></p>
+      <div class="row">
+        <button value="no" class="ghost">Not yet</button>
+        <button value="yes" class="primary">Yes, go ahead</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="firebase-config.js" defer></script>
+  <script src="auth.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
